@@ -1,0 +1,13 @@
+# Build artifacts
+visco
+obj/
+*.o
+
+# Output files
+*.csv
+
+# Editor files
+.vscode/
+.idea/
+*~
+*.swp
